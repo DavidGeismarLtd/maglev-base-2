@@ -22,3 +22,6 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+
+
+For documentation : please refer to https://github.com/maglevhq/maglev-documentation
