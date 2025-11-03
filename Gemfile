@@ -28,7 +28,7 @@ gem "jbuilder"
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
 gem "tzinfo-data", platforms: %i[ windows jruby ]
 
-gem 'maglevcms', '~> 2.0.0'
+gem 'maglevcms', '~> 2.1.0'
 
 gem 'maglevcms-hyperui-kit', '~> 1.2.0'
 
