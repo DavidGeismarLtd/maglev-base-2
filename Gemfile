@@ -30,7 +30,7 @@ gem "tzinfo-data", platforms: %i[ windows jruby ]
 
 gem 'maglevcms', '~> 2.0.0'
 
-gem 'maglevcms-hyperui-kit', '~> 1.2.0'
+gem 'maglevcms-hyperui-kit', '~> 1.3.0'
 
 
 
